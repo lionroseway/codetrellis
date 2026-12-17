@@ -100,7 +100,7 @@
     "tsx": "^4.23.15",
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.72.1",
-    "vite": "^7.3.6"
+    "vite": "^7.3.8"
   },
   "dependencies": {
     "@codemirror/lang-go": "^6.0.1",
